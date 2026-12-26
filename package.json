@@ -1,0 +1,20 @@
+{
+  "name": "keynate-mcp-client",
+  "version": "0.1.0",
+  "description": "A small TypeScript client and examples for the Keynate MCP server",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kanhaiya Kumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/keynate-hq/keynate-mcp-client.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "list-tools": "node examples/list-tools.mjs",
+    "call-tool": "node examples/call-tool.mjs"
+  },
+  "keywords": ["mcp", "model-context-protocol", "keynate", "ai-tools"]
+}
